@@ -21,7 +21,7 @@
   
   DTCM                0x20000000      0xFF00    0x2C20 = 11296
     .stacks           0x20000000                  7680                  
-    .data             0x20001E00                  3616 load address 0x9018D170
+    .data             0x20001E00                  3616 load address 0x9018D1E0
     .heap             0x20002C20                     0                  
   
   PRESERVE            0x2000FF00       0x100      0xFC = 252
@@ -31,7 +31,7 @@
     startup           0x90115300                   432                  
     .version_str      0x901154B0                    88                  
   
-  FLASH_PROGRAM       0x90115600     0x87A00   0x78990 = 493968
+  FLASH_PROGRAM       0x90115600     0x87A00   0x78A00 = 494080
     .patch_data       0x90115600                  1040                  
     .sysintcall.init  0x90115A10                    44                  
     .rom_ram_text     0x90115A3C                  3120                  
@@ -46,8 +46,8 @@
     .plt_ramtext      0x9011AC80                 29376                  
     .btc_ramtext      0x90121F40                  7616                  
     .initcall.init    0x90123D00                     0                  
-    .text             0x90123D00                431216                  
-    .data             0x9018D170                  3616                  
+    .text             0x90123D00                431328                  
+    .data             0x9018D1E0                  3616                  
   
   CPUTRACE_RAM        0x52006000       0x3FC     0x3FC = 1020
     .cputrace_mem     0x52006000                  1020                  
@@ -65,7 +65,7 @@
   --------------------------------  --------  -----
 
 
-  .text                                57864
+  .text                                57954
 
     open_source                         8193
       GmSSL3.1.1                            
@@ -393,8 +393,8 @@
                 libgcc                      
                   libgcc2                         2782
 
-    application                         2726
-      samples                           2722
+    application                         2816
+      samples                           2812
         prj                                 
           bsp                           2522
             src                             
@@ -404,7 +404,7 @@
               key                                  246
               led                                   28
 
-          main                                     200
+          main                                     290
 
       bs21e                                4
         standard                            
@@ -1072,8 +1072,8 @@
 
   Mismatched section sizes...
 
-         .text  .lst file = 431216 (0x69470)
-                 .du file = 57864 (0xE208)
+         .text  .lst file = 431328 (0x694E0)
+                 .du file = 57954 (0xE262)
 
          .data  .lst file = 3616 (0xE20)
                  .du file = 469 (0x1D5)

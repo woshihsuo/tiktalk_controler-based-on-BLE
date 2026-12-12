@@ -45,7 +45,7 @@ enum {
 };
 
 static uint16_t g_device_keyboard_appearance_value = GAP_BLE_APPEARANCE_TYPE_MOUSE;
-static uint8_t g_device_keyboard_name_value[32] = {'h','i','d','-','d','y', '\0'};
+static uint8_t g_device_keyboard_name_value[32] = {'i','o','s','-','d','y', '\0'};
 static uint8_t g_device_keyboard_name_len = 6; /* "hid-dy" real length */
 /* HID information value for test */
 static uint8_t hid_information_val[] = { uint16_to_byte(BLE_HID_VERSION), BLE_HID_INFO_COUNTRY_CODE,

@@ -73,13 +73,14 @@
 312     ./.text/application/samples/prj/bsp/src/ble_hid_adv.c/ble_hid_set_adv_data
 70      ./.text/application/samples/prj/bsp/src/ble_hid_adv.c/ble_hid_start_adv
 8       ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/ble_modulation_index_values
-50      ./.text/application/samples/prj/main.c/ble_mouse_send.constprop.1
+50      ./.text/application/samples/prj/main.c/ble_mouse_send.constprop.0
 32      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/ble_pk_payload_type_values
 24      ./.text/application/samples/prj/bsp/src/ble.c/ble_power_on_cbk
 16      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/ble_rf_rx_phy_values
 36      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/ble_rf_rx_write_param_syntax
 16      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/ble_rf_tx_phy_values
 48      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/ble_rf_tx_write_param_syntax
+54      ./.text/application/samples/prj/main.c/ble_swipe
 10      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/bt_at_ble_register_callback_cmd
 10      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/bt_at_ble_reset_cmd
 30      ./.text/middleware/chips/bs2x/at/at_btc_cmd_table/at_btc_product.c/bt_at_ble_rf_rx_cmd
@@ -361,7 +362,7 @@
 2       ./.text/drivers/drivers/hal/watchdog/v151/hal_watchdog_v151.c/hal_watchdog_v151_init
 18      ./.text/drivers/drivers/hal/watchdog/v151/hal_watchdog_v151.c/hal_watchdog_v151_kick
 100     ./.text/drivers/drivers/hal/watchdog/v151/hal_watchdog_v151.c/hal_watchdog_v151_set_attr
-96      ./.text/application/samples/prj/main.c/hid_task
+88      ./.text/application/samples/prj/main.c/hid_task
 14      ./.text/drivers/chips/bs2x/liteos/idle_config.c/idle_task_config
 16      ./.text/drivers/chips/bs2x/liteos/idle_config.c/idle_task_process
 65      ./.text/home/xujie/workspace/sec_image_tool/iot_sec_image_src/gen_sec_image_tools/output/e018/image_info.c/image_info
@@ -588,7 +589,7 @@
 130     ./.text/middleware/utils/dfx/preserve/private/preserve.c/system_boot_reason_print
 268     ./.text/middleware/utils/dfx/preserve/private/preserve.c/system_boot_reason_process
 8       ./.text/drivers/chips/bs2x/porting/systick/systick_porting.c/systick_porting_base_addr_get
-50      ./.text/application/samples/prj/main.c/task_entry
+94      ./.text/application/samples/prj/main.c/task_entry
 82      ./.text/drivers/drivers/driver/timer/timer.c/timer_get_next_timer
 98      ./.text/drivers/drivers/driver/timer/timer.c/timer_set_next_timer_interrupt
 126     ./.text/drivers/drivers/driver/timer/timer.c/timer_update_timers_time
@@ -1322,4 +1323,4 @@
 44      ./.osal_xip/kernel/osal/src/liteos/osal_addr.c/osal_vzalloc
 524     ./.patch_data/drivers/chips/bs2x/arch/src/patch.c/patch_cmp
 512     ./.patch_data/drivers/chips/bs2x/arch/src/patch.c/patch_remap
-done. Lines: 9712, Matches: 1324
+done. Lines: 9713, Matches: 1325
